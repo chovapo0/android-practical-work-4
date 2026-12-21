@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Как ты сегодня?</string>
+    <string name="start">Давай знакомиться!</string>
+    <string name="name">Как тебя зовут?</string>
+    <string name="empty">Сначала введи имя</string>
+    <string name="question">Как настроение?</string>
+    <string name="good">Отлично</string>
+    <string name="ok">Спокойно</string>
+    <string name="bad">Грустно</string>
+    <string name="hello">Привет, %1$s!</string>
+    <string name="happy">Здорово! Что тебя сегодня порадовало?</string>
+    <string name="calm">Пусть день пройдёт в твоём ритме.</string>
+    <string name="sad">Обнимаю. Надеюсь, скоро станет полегче.</string>
+    <string name="reset">Начать заново</string>
+</resources>

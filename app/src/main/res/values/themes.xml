@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.PracticalWork4" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#50439B</item>
+        <item name="colorSecondary">#50439B</item>
+        <item name="android:windowBackground">#F5F3FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">#292044</item>
+    </style>
+    <style name="Choice" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">17sp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+</resources>
